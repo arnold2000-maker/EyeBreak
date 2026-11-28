@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.gradle/
+.kotlin/
+local.properties
+**/build/
+*.iml
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+captures/
+.cxx/
+.externalNativeBuild/
